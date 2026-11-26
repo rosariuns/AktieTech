@@ -34,7 +34,7 @@ export function Footer() {
         ))}
       </div>
       <div className="footer-end">
-        <p>Feito com amor na aula de Programação Web <span aria-hidden="true">💙</span> © {new Date().getFullYear()} AktieTech. Todos os direitos reservados.</p>
+        <p>Feito na aula de Programação Web <span aria-hidden="true"></span> © {new Date().getFullYear()} AktieTech. Todos os direitos reservados.</p>
       </div>
     </footer>
   )
