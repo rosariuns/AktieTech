@@ -55,7 +55,7 @@ export function Home() {
             <h1 id="hero-title">Uma solução para organizar seu negócio</h1>
             <p>Você sabe que, para alcançar o sucesso, é fundamental ter parceiros que te impulsionem a ir mais longe.</p>
             <div className="hero-actions">
-              <Button href="#precos">Cadastre-se</Button>
+              <Button href="#precos">Ver planos</Button>
               <Button href="#solucoes" variant="secondary">Veja mais</Button>
             </div>
           </section>
