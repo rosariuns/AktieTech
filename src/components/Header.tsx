@@ -51,8 +51,8 @@ export function Header() {
           {links.map(([href, label]) => <a key={href} href={href}>{label}</a>)}
         </nav>
         <div className="header-actions">
-          <a className="login" href="#contato">Login</a>
-          <Button href="#precos">Cadastre-se <Icon name="arrow" size={17} /></Button>
+          <a className="login" href="#contato">Fale conosco</a>
+          <Button href="#precos">Ver planos<Icon name="arrow" size={17} /></Button>
         </div>
         <button ref={opener} className="icon-button menu-trigger" type="button"
           aria-label="Abrir menu" aria-controls="menu-mobile" aria-expanded={open} onClick={openMenu}>
